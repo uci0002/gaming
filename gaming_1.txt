@@ -1,0 +1,2 @@
+Hello all
+This is the class introduction to visual scripting of games
